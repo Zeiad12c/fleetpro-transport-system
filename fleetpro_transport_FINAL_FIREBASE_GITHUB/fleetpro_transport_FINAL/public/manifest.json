@@ -1,0 +1,9 @@
+{
+  "name": "منظومة خاصة بالنقلية",
+  "short_name": "النقلية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1f3d",
+  "theme_color": "#d4af37",
+  "icons": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "fleetpro-transport-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "firebase deploy",
+    "serve": "firebase emulators:start --only hosting,firestore,storage"
+  },
+  "devDependencies": {
+    "firebase-tools": "latest"
+  }
+}
